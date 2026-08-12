@@ -1,0 +1,4 @@
+Task 2 - Git & GitHub Workflow
+
+Practicing branches, commits, pull requests, and merge conflits.
+Change made in main branch.
